@@ -1,0 +1,24 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+*.egg-info/
+
+# Local datasets, outputs, caches, and model weights are not versioned.
+data/*
+!data/README.md
+outputs/
+logs/
+checkpoints/
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
